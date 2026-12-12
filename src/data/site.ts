@@ -5,7 +5,7 @@ export const site = {
   location: 'NJ',
   timeZone: 'America/New_York',
   description:
-    'Undergraduate at Princeton. Distributed systems, ML infrastructure, low-latency software.',
+    'Phu Duong is a Princeton computer science student interested in distributed systems, ML infrastructure, and low-latency software.',
 } as const;
 
 export const nav = [
